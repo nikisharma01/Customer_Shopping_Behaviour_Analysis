@@ -111,8 +111,7 @@ Customer-Shopping-Behavior-Analysis/
 │   └── customer_behaviour_dashboard.pbix
 │
 ├── README.md
-├── requirements.txt
-└── LICENSE
+├└── LICENSE
 ```
 
 ---
