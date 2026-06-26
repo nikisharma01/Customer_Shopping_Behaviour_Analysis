@@ -99,16 +99,16 @@ Created an interactive Power BI dashboard including:
 Customer-Shopping-Behavior-Analysis/
 │
 ├── data/
-│   └── customer_shopping_behavior.csv
+│   └── customer_shopping_behaviour.csv
 │
 ├── notebooks/
-│   └── customer_analysis.ipynb
+│   └── customer_shopping_analysis.ipynb
 │
 ├── sql/
-│   └── customer_queries.sql
+│   └── customer_behaviour.sql
 │
 ├── dashboard/
-│   └── Customer_Shopping_Dashboard.pbix
+│   └── customer_behaviour_dashboard.pbix
 │
 ├── README.md
 ├── requirements.txt
