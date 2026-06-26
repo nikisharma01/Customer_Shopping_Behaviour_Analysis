@@ -122,13 +122,14 @@ Customer-Shopping-Behavior-Analysis/
 1. Clone the repository.
 
 ```bash
-git clone https://github.com/yourusername/Customer-Shopping-Behavior-Analysis.git
+git clone https://github.com/nikisharma01/Customer_Shopping_Behaviour_Analysis.git
+cd Customer_Shopping_Behaviour_Analysis
 ```
 
 2. Install required libraries.
 
 ```bash
-pip install -r requirements.txt
+pip install pandas numpy sqlalchemy psycopg2-binary jupyter
 ```
 
 3. Open the Jupyter Notebook.
